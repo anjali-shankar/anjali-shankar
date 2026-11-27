@@ -11,7 +11,7 @@ Independent researcher, Co-Investigator on a PARAM Rudra (National Supercomputin
 - **2,251 DFT calculations** (Quantum ESPRESSO) across crystal, liquid, supercooled and glassy Mg-Ca in seven compositions, run by my own Python scheduler inside Slurm allocations
 - **Two potentials** on the same data, MACE-MPA-0 fine-tuned and MACE from scratch. Fine-tuning cuts the force error against DFT from 26.6 to **11.4 meV/Å**
 - LAMMPS + MACE on **64 nodes (128 A100s, 3.1 M atoms) at 94.9% weak-scaling efficiency**, 8.3 M atom-steps/s. The NVIDIA container path was 27x faster than the native build
-- Even zero-shot, MACE reproduces the glass's Mg-to-Ca icosahedral-centre ratio (3.3, against 5.6 from experiment), where classical 2NN-MEAM gives 1.0
+- Even zero-shot, MACE moves the glass's Mg-to-Ca icosahedral-centre ratio toward experiment (3.3 against 5.6), where classical 2NN-MEAM gives 1.0
 - Compute finished Nov 2026. The models and dataset will be released with the journal paper, which is in preparation
 
 ## AI training and evaluation
@@ -38,6 +38,6 @@ I write and review expert physics, chemistry and simulation tasks for frontier A
 
 ## Open to
 
-Scientific ML, computational materials and AI training and evaluation roles, in Bengaluru or remote.
+Scientific ML, HPC/GPU computing, computational materials and AI training and evaluation roles, in Bengaluru or remote.
 
 **Find me:** [Website](https://anjali-shankar.github.io/) · [LinkedIn](https://www.linkedin.com/in/anjali-rameja/) · [Google Scholar](https://scholar.google.com/citations?user=86g1wk4AAAAJ) · anjalirameja1993@gmail.com
