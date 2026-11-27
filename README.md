@@ -1,19 +1,26 @@
 # Hi, I'm Anjali
 
-I'm a **computational physicist** (PhD) building **physics-aware machine-learning surrogates for atomistic simulation**. I handle the whole loop: DFT data, model training, validation against physics and experiment, and deployment on multi-node GPUs.
+I'm a **computational physicist** (PhD) building **physics-aware machine-learning surrogates for atomistic simulation**. I handle the whole loop: DFT data, model training, validation against physics and experiment, and deployment on multi-node GPUs. I also **write and review the scientific tasks used to train and evaluate frontier AI models**.
 
 🌐 **[anjali-shankar.github.io](https://anjali-shankar.github.io/)** · 📄 [CV (PDF)](https://anjali-shankar.github.io/Anjali_S_Rameja_CV.pdf)
 
-## Now
+## Research: two MACE potentials for Mg-Ca metallic glasses
 
-**Fine-tuning the MACE-MPA-0 atomistic foundation model for Mg-Ca metallic glasses** (independent researcher, 2026 to present)
-- 2,000-geometry DFT training set (Quantum ESPRESSO) across crystal, liquid, supercooled and glassy states, with an active-learning round targeting the model's errors
-- LAMMPS + MACE (libtorch, Kokkos, CUDA) on multi-node A100 GPUs: **96% weak-scaling efficiency on 8 nodes**, up to 3.3x throughput from memory tuning
-- Zero-shot MACE reproduces the glass's Mg-to-Ca icosahedral-centre ratio (3.3, against 5.6 from experiment), where classical 2NN-MEAM gives 1.0
-- Completion expected Nov 2026, with a public release of the fine-tuned MLIP and a journal paper to follow
-- Co-Investigator on a PARAM Rudra (National Supercomputing Mission) A100 allocation
+Independent researcher, Co-Investigator on a PARAM Rudra (National Supercomputing Mission) A100 allocation, 2026.
 
-I also write and review scientific-coding and physics evaluation tasks for frontier AI labs (Turing, Aligned, Handshake AI).
+- **2,251 DFT calculations** (Quantum ESPRESSO) across crystal, liquid, supercooled and glassy Mg-Ca in seven compositions, run by my own Python scheduler inside Slurm allocations
+- **Two potentials** on the same data, MACE-MPA-0 fine-tuned and MACE from scratch. Fine-tuning cuts the force error against DFT from 26.6 to **11.4 meV/Å**
+- LAMMPS + MACE on **64 nodes (128 A100s, 3.1 M atoms) at 94.9% weak-scaling efficiency**, 8.3 M atom-steps/s. The NVIDIA container path was 27x faster than the native build
+- Even zero-shot, MACE reproduces the glass's Mg-to-Ca icosahedral-centre ratio (3.3, against 5.6 from experiment), where classical 2NN-MEAM gives 1.0
+- Compute finished Nov 2026. The models and dataset will be released with the journal paper, which is in preparation
+
+## AI training and evaluation
+
+I write and review expert physics, chemistry and simulation tasks for frontier AI labs. Each task comes with a reference solution and an automated grader.
+
+- **Mercor**: Writer, Science Simulation (Nov 2026 to present). I record and narrate my simulation workflows as expert material for training AI models
+- **Turing**: task author and reviewer (Jun 2026 to present). I write paper-derived scientific coding tasks with hidden test suites and agentic LAMMPS tool-use tasks, and I review Terminal-Bench tasks
+- **Aligned** and **Handshake AI** (Sep to Nov 2026): containerised terminal tasks with verifiers, and adversarial multimodal physics tasks
 
 ## Background
 
@@ -31,6 +38,6 @@ I also write and review scientific-coding and physics evaluation tasks for front
 
 ## Open to
 
-Computational materials scientist and scientific ML roles in Bengaluru: biomedical, semiconductor, energy storage, structural alloys and R&D centres.
+Scientific ML, computational materials and AI training and evaluation roles, in Bengaluru or remote.
 
 **Find me:** [Website](https://anjali-shankar.github.io/) · [LinkedIn](https://www.linkedin.com/in/anjali-rameja/) · [Google Scholar](https://scholar.google.com/citations?user=86g1wk4AAAAJ) · anjalirameja1993@gmail.com
