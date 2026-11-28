@@ -6,27 +6,27 @@ I'm a **computational physicist** (PhD) building **physics-aware machine-learnin
 
 ## Research: two MACE potentials for Mg-Ca metallic glasses
 
-Independent researcher, Co-Investigator on a PARAM Rudra (National Supercomputing Mission) A100 allocation, 2026.
+Co-Investigator (PI: Prof. N. K. Bhatt) on a PARAM Rudra (National Supercomputing Mission) A100 allocation, Aug to Nov 2026.
 
 - **2,251 DFT calculations** (Quantum ESPRESSO) across crystal, liquid, supercooled and glassy Mg-Ca in seven compositions, run by my own Python scheduler inside Slurm allocations
-- **Two potentials** on the same data, MACE-MPA-0 fine-tuned and MACE from scratch. Fine-tuning cuts the force error against DFT from 26.6 to **11.4 meV/Å**
-- LAMMPS + MACE on **64 nodes (128 A100s, 3.1 M atoms) at 94.9% weak-scaling efficiency**, 8.3 M atom-steps/s. The NVIDIA container path was 27x faster than the native build
-- Even zero-shot, MACE moves the glass's Mg-to-Ca icosahedral-centre ratio toward experiment (3.3 against 5.6), where classical 2NN-MEAM gives 1.0
+- **Two potentials** on the same data: force errors against DFT of **11.4 meV/Å** (fine-tuned MACE-MPA-0) and 13.8 meV/Å (from scratch), against 26.6 for the zero-shot foundation model
+- LAMMPS + MACE on **64 nodes (128 A100s, 3.1 M atoms) at 94.9% weak-scaling efficiency**, 8.3 M atom-steps/s; strong scaling held 95% to 16 nodes
+- **Root causes, not workarounds:** traced a 27x native-vs-container gap to a LAMMPS bug that forced the native build onto a slower interface, traced a multi-GPU crash to the LAMMPS Kokkos ML-IAP communication code (defect report with a 30-second reproducer), and isolated a failing A100 with 27 uncorrected ECC errors
+- Even zero-shot, MACE moves the glass's Mg-to-Ca icosahedral-centre ratio toward experiment (3.3 against 5.6, Saksl 2019), where classical 2NN-MEAM gives 1.0
 - Compute finished Nov 2026. The models and dataset will be released with the journal paper, which is in preparation
 
 ## AI training and evaluation
 
-I write and review expert physics, chemistry and simulation tasks for frontier AI labs. Each task comes with a reference solution and an automated grader.
+I write and review expert physics, chemistry and simulation tasks for frontier AI labs, each with a reference solution and an automated grader: paper-derived scientific coding tasks with hidden test suites, agentic LAMMPS and Terminal-Bench tasks, review of other contributors' tasks, rubric grading and failure-mode notes, and narrated expert workflows.
 
-- **Mercor**: Writer, Science Simulation (Nov 2026 to present). I record and narrate my simulation workflows as expert material for training AI models
-- **Turing**: task author and reviewer (Jun 2026 to present). I write paper-derived scientific coding tasks with hidden test suites and agentic LAMMPS tool-use tasks, and I review Terminal-Bench tasks
-- **Aligned** and **Handshake AI** (Sep to Nov 2026): containerised terminal tasks with verifiers, and adversarial multimodal physics tasks
+Turing, task author and reviewer (Jun 2026 to present) · Mercor, Writer, Science Simulation (Nov 2026 to present) · Aligned and Handshake AI (Sep to Nov 2026)
 
 ## Background
 
 - **Six years of molecular dynamics and DFT** on bulk metallic glasses (Mg₂Ca, Al₂Ca, Al₄Ca, Ca₆₁Al₃₉) and liquid W and Mo, from 300 K to 5800 K
 - Transport (Green-Kubo, Stokes-Einstein breakdown), glass transition, elastic properties and structure (RDF, S(q), CNA)
 - Python analysis pipelines: [metallic-glass-md](https://github.com/anjali-shankar/metallic-glass-md)
+- **Nine years teaching** computational and condensed matter physics, supervising MD dissertations and running simulation workshops
 
 ## Selected publications (as A. Shankar)
 
@@ -38,6 +38,6 @@ I write and review expert physics, chemistry and simulation tasks for frontier A
 
 ## Open to
 
-Scientific ML, HPC/GPU computing, computational materials and AI training and evaluation roles, in Bengaluru or remote.
+Scientific ML and HPC/GPU roles, plus computational materials and AI training and evaluation, in Bengaluru or remote.
 
 **Find me:** [Website](https://anjali-shankar.github.io/) · [LinkedIn](https://www.linkedin.com/in/anjali-rameja/) · [Google Scholar](https://scholar.google.com/citations?user=86g1wk4AAAAJ) · anjalirameja1993@gmail.com
