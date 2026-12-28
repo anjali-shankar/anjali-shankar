@@ -17,7 +17,7 @@ Co-Investigator (PI: Prof. N. K. Bhatt) on a PARAM Rudra (National Supercomputin
 
 ## AI training and evaluation
 
-Over 100 tasks authored and over 100 reviewed in Materials Science and Physical Sciences, each with a reference solution and an automated grader: paper-derived SciCode problems with hidden test suites, Terminal-Bench and agentic LAMMPS tasks, and adversarial multimodal tasks. I also grade model responses, document failure modes and narrate expert workflows.
+Over 100 tasks authored and over 100 reviewed in Materials Science and Physical Sciences, each with a reference solution and an automated grader: paper-derived SciCode problems with hidden test suites, Terminal-Bench tasks and adversarial multimodal tasks. I also grade model responses, document failure modes and narrate expert workflows.
 
 **SME, Materials Science and Physical Sciences (contract), Jun 2026 to present**
 
