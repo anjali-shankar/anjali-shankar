@@ -1,6 +1,6 @@
 # Hi, I'm Anjali
 
-I'm a **computational physicist** (PhD) building **physics-aware machine-learning surrogates for atomistic simulation**. I handle the whole loop: DFT data, model training, validation against physics and experiment, and deployment on multi-node GPUs. I also **write and review the scientific tasks used to train and evaluate frontier AI models**.
+I'm a **computational physicist** (PhD) building **physics-aware machine-learning surrogates for atomistic simulation**. I handle the whole loop: DFT data, model training, validation against physics and experiment, and deployment on multi-node GPUs. I am also a **pod lead, reviewer and author of scientific tasks used to train and evaluate frontier AI models**.
 
 🌐 **[anjali-shankar.github.io](https://anjali-shankar.github.io/)** · 📄 [CV (PDF)](https://anjali-shankar.github.io/Anjali_S_Rameja_CV.pdf)
 
@@ -17,9 +17,16 @@ Co-Investigator (PI: Prof. N. K. Bhatt) on a PARAM Rudra (National Supercomputin
 
 ## AI training and evaluation
 
-I write and review expert physics, chemistry and simulation tasks for frontier AI labs, each with a reference solution and an automated grader: paper-derived scientific coding tasks with hidden test suites, agentic LAMMPS and Terminal-Bench tasks, review of other contributors' tasks, rubric grading and failure-mode notes, and narrated expert workflows.
+Over 100 tasks authored and over 100 reviewed in Materials Science and Physical Sciences, each with a reference solution and an automated grader: paper-derived SciCode problems with hidden test suites, Terminal-Bench and agentic LAMMPS tasks, and adversarial multimodal tasks. I also grade model responses, document failure modes and narrate expert workflows.
 
-Turing, task author and reviewer (Jun 2026 to present) · Mercor, Writer, Science Simulation (Nov 2026 to present) · Aligned and Handshake AI (Sep to Nov 2026)
+**SME, Materials Science and Physical Sciences (contract), Jun 2026 to present**
+
+- **Turing:** pod lead, review, SciCode and Terminal-Bench
+- **AfterQuery:** SciCode and Terminal-Bench
+- **micro1:** Terminal-Bench
+- **Mercor:** narrated simulation workflows
+- **Handshake AI:** multimodal and Terminal-Bench
+- **Aligned:** Terminal-Bench
 
 ## Background
 
